@@ -27,7 +27,7 @@
 
 <img src="assets/h-stats.svg" width="100%" alt="GitHub Stats">
 
-<img src="https://raw.githubusercontent.com/BadutZY/BadutZY/output/stats.svg" width="100%" alt="GitHub stats: contributions, streaks, languages and monthly activity">
+<img src="https://raw.githubusercontent.com/BadutZY/BadutZY/output/stats.svg" width="100%" alt="GitHub stats: contributions, streaks and languages">
 
 <img src="https://raw.githubusercontent.com/BadutZY/BadutZY/output/snake.svg" width="100%" alt="Contribution snake animation">
 

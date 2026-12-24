@@ -123,39 +123,14 @@ def render(data):
     if not shown:
         out.append(text(34, 302, "no public code yet", "#8c8c8c"))
 
-    # Monthly activity as an ASCII column chart
-    months = {}
-    for date, c in days:
-        months[date[:7]] = months.get(date[:7], 0) + c
-    last = sorted(months)[-12:]
-    peak = max((months[m] for m in last), default=0) or 1
-    out.append('<path d="M34 350H866" stroke="#262626"/>')
-    out.append(text(34, 380, "- Monthly activity", "#f2a25e", 14, True))
-    shades = ["#7a3d08", "#8f4809", "#a4540b", "#b85a0c", "#cc650d", "#e0700f", "#e87f24", "#f2a25e"]
-    base = 506
-    for i, key in enumerate(last):
-        cx = 69 + i * 69.5
-        n = months[key]
-        level = max(1, round(n / peak * 8)) if n else 0
-        col = [text(cx, base - r * 12, "@@@@@" if r == level - 1 else "#####", shades[r], 12, True, "middle")
-               for r in range(level)]
-        if not level:
-            col.append(text(cx, base, ".....", "#3a3a3a", 12, anchor="middle"))
-        col.append(text(cx, base - max(level, 1) * 12 - 2, f"{n:,}", "#ffffff" if n else "#4a4a4a", 11, anchor="middle"))
-        out.append(f'<g class="m" style="animation-delay:{i * 0.18:.2f}s">{"".join(col)}</g>')
-        out.append(text(cx, 528, f"{dt.date.fromisoformat(key + '-01'):%b}", "#8c8c8c", 12, anchor="middle"))
-
-    w, h = 900, 550
+    w, h = 900, 350
     label = (f"GitHub stats for {data['login']}: {total} contributions in the last 12 months, {active} active days, "
              f"longest streak {longest} days, {data['repos']} public repos. Top languages: "
              + ", ".join(f"{n} {v / size_sum:.0%}" for n, v in shown))
     corners = "".join(
         f'<path d="{d}" fill="none" stroke="#e0700f" stroke-width="2"/>'
         for d in ("M12 26V12H26", "M888 26V12H874", f"M12 {h-26}V{h-12}H26", f"M888 {h-26}V{h-12}H874"))
-    style = ("text{font-family:ui-monospace,SFMono-Regular,Consolas,'DejaVu Sans Mono',Menlo,monospace}"
-             ".m{animation:w 4s ease-in-out infinite}"
-             "@keyframes w{0%,40%,100%{opacity:.72}20%{opacity:1}}"
-             "@media(prefers-reduced-motion:reduce){*{animation:none!important}}")
+    style = ("text{font-family:ui-monospace,SFMono-Regular,Consolas,'DejaVu Sans Mono',Menlo,monospace}")
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" '
             f'aria-label="{html.escape(label)}"><title>{html.escape(label)}</title><style>{style}</style>'
             f'<rect x=".5" y=".5" width="{w-1}" height="{h-1}" rx="18" fill="#000000" stroke="#262626"/>'
