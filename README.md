@@ -6,15 +6,9 @@
 
 <br>
 
-<img src="assets/h-about.svg" width="100%" alt="About Me">
-  
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/about-still.png"><img src="assets/about.webp" width="100%" alt="Vibe coder from Bogor. Minecraft Java mods on Modrinth and CurseForge, websites with React, Next.js and Laravel, learning Laravel, Filament, PHP and Java. Member of Equinox Interactive (SwimmingFox, Ari8Bit, BadutZY), making games with Unity and C#."></picture>
+<img src="assets/h-stack.svg" width="100%" alt="Tech Stack">
 
-<img src="assets/cier.gif" width="48%" alt="Animated clip"> <img src="assets/cekim.gif" width="15.2%" alt="Animated clip">
-
-<img src="assets/lab3d.svg" width="100%" alt="ASCII 3D animation: donut, cube and globe">
-
-<br>
+<img src="assets/stack.svg" width="100%" alt="Tech stack: JavaScript, TypeScript, PHP, Java, Kotlin, C#, C++, GDScript, HTML, CSS, React, Next.js, Laravel, Tailwind CSS, Supabase, Unity, Godot, Fabric, Forge, NeoForge and more">
 
 <img src="assets/h-ai.svg" width="100%" alt="AI Co-Pilots">
 
@@ -25,24 +19,9 @@
   <a href="https://chatgpt.com/"><img src="https://img.shields.io/badge/ChatGPT-101010?style=for-the-badge" alt="ChatGPT"></a>
 </p>
 
-<br>
+<img src="assets/cier.gif" width="48%" alt="Animated clip"> <img src="assets/cekim.gif" width="15.2%" alt="Animated clip">
 
-<img src="assets/h-stack.svg" width="100%" alt="Tech Stack">
-
-<img src="assets/stack.svg" width="100%" alt="Tech stack: JavaScript, TypeScript, PHP, Java, Kotlin, C#, C++, GDScript, HTML, CSS, React, Next.js, Laravel, Tailwind CSS, Supabase, Unity, Godot, Fabric, Forge, NeoForge and more">
-<br>
-
-<img src="assets/h-work.svg" width="100%" alt="Projects">
-
-<img src="assets/work.svg" width="100%" alt="Website: VYREZTA Website, JKT48 Stream, Solar System 3D; Game: BoxSiege, Super Pixel Bros, JEKETI Rhythm Redesign; Mod: Stackable Items Mod, Auto Use Totem, Craftable Items Mod">
-
-<p align="center">
-  <a href="https://rizkymp.my.id/projects"><img src="https://img.shields.io/badge/All_Projects-101010?style=for-the-badge" alt="All_Projects"></a>
-  <a href="https://modrinth.com/user/BadutZY"><img src="https://img.shields.io/badge/Modrinth-101010?style=for-the-badge&logo=modrinth&logoColor=e0700f" alt="Modrinth"></a>
-  <a href="https://www.curseforge.com/members/badutzy/"><img src="https://img.shields.io/badge/CurseForge-101010?style=for-the-badge&logo=curseforge&logoColor=e0700f" alt="CurseForge"></a>
-</p>
-
-<img src="assets/phosphor.svg" width="100%" alt="Phosphor oscilloscope animation">
+<img src="assets/lab3d.svg" width="100%" alt="ASCII 3D animation: donut, cube and globe">
 
 <br>
 
@@ -82,11 +61,12 @@
 
 <img src="assets/h-support.svg" width="100%" alt="Support Me">
 
-You can help me by donating:
-
 <p align="center">
   <a href="https://www.paypal.com/paypalme/BADUTZY"><img src="https://img.shields.io/badge/PayPal-101010?style=for-the-badge&logo=paypal&logoColor=e0700f" alt="PayPal"></a>
+  <a href="https://saweria.co/badutzy"><img src="https://img.shields.io/badge/Saweria-101010?style=for-the-badge&logo=cashapp&logoColor=e0700f" alt="Saweria"></a>
 </p>
+
+
 
 <img src="assets/glyph.svg" width="100%" alt="Glyph rain animation: BadutZY">
 
