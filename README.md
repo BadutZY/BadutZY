@@ -12,12 +12,7 @@
 
 <img src="assets/h-ai.svg" width="100%" alt="AI Co-Pilots">
 
-<img src="assets/ai.svg" width="100%" alt="Claude: coding. ChatGPT: idea references and asking questions.">
-
-<p align="center">
-  <a href="https://claude.ai/"><img src="https://img.shields.io/badge/Claude-101010?style=for-the-badge&logo=claude&logoColor=e0700f" alt="Claude"></a>
-  <a href="https://chatgpt.com/"><img src="https://img.shields.io/badge/ChatGPT-101010?style=for-the-badge" alt="ChatGPT"></a>
-</p>
+<img src="assets/ai.svg" width="100%" alt="Claude for coding. ChatGPT for ideas and questions.">
 
 <img src="assets/cier.gif" width="48%" alt="Animated clip"> <img src="assets/cekim.gif" width="15.2%" alt="Animated clip">
 
